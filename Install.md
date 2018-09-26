@@ -6,7 +6,7 @@ After installing MOOSE, double check of having the following folders on your loc
 
 `~/projects`
 
-**Step 2.** After installing the MOOSE environment, execute the following commands in the directory above your MOOSE directory:
+**Step 2.** After installing the MOOSE environment, execute the following commands:
 
 `cd ~/projects`
 
