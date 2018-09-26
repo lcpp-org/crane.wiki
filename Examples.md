@@ -11,3 +11,5 @@ Example 2 is a simple extension of Example 1, illustrating how to add more plasm
 # Example 3: Nitrogen Plasma
 
 Example 3 solves a more complex nitrogen plasma made of 11 species interacting with a network of 34 reactions. 
+
+[[images/example_3.png]]
