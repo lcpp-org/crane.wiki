@@ -18,7 +18,7 @@ After installing MOOSE, make sure you have the following folder on your local ma
 
 where `n` is the number of logical processors on your computer. 
 
-**Step 3:**
+**Step 3.**
 Run tests to make sure CRANE is installed properly. 
 `./run_tests`
 
