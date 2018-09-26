@@ -6,4 +6,4 @@ As a MOOSE application, CRANE inherits the same classes and syntax as the MOOSE 
 1. As a standalone software, it is designed to solve a general system of zero-dimensional reaction equations;
 2. Coupled into Zapdos, CRANE solves a system of one-dimensional, time-dependent reaction pathways as part of the fluid plasma solver. 
 
-The software is capable of utilizing rate coefficients that are either constant or energy-dependent, with rates derived from electron energy distribution function solvers, allowing the inclusion of experimental cross-sections (e.g. such as those from the [LX-Cat](https://fr.lxcat.net/data/set_type.php) database) and experimental rate coefficients. 
+The software is capable of utilizing rate coefficients that are either constant or energy-dependent, with rates derived from electron energy distribution function solvers, allowing the inclusion of experimental cross-sections (e.g. such as those from the [LX-Cat database](https://fr.lxcat.net/data/set_type.php)) and experimental rate coefficients. 
