@@ -1,1 +1,1 @@
-Welcome to the crane wiki!
+CRANE (Chemical ReAction NEtwork tool for plasma chemistry) is a new software developed as part of NSF project 1740310 for the general treatment of plasma chemistry problems with an arbitrary number of reacting plasma species and arbitrary number of plasma reaction pathways. The mathematical kernel of the software is a coupled system of ODE rate equations: 
