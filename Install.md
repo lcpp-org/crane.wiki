@@ -2,7 +2,7 @@
 
 `http://mooseframework.org/`
 
-After installing MOOSE, double check of having the following folders on your local machine containing MOOSE
+After installing MOOSE, double check of having the following folder on your local machine containing MOOSE
 
 `~/projects`
 
