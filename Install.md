@@ -24,3 +24,8 @@ Run tests to make sure CRANE is installed properly.
 `./run_tests`
 
 If all the tests pass, CRANE has been successfully installed. 
+
+Installation has been successfully tested on the following Operating Systems: 
+* Ubuntu 16.04
+* Ubuntu 18.04
+* Mac OS 10.13
