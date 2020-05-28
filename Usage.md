@@ -4,7 +4,7 @@ Crane accepts rate coefficients in three formats: constant, function (denoted by
 
 An example of the usage of each is shown below. 
 
-`[ChemicalReactions]`
+`\[ChemicalReactions\]`
   `[./ScalarNetwork]`
      `species = 'e Ar* Ar+ Ar Ar2+'`
      `reaction_coefficient_format = 'rate'`
