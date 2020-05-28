@@ -4,20 +4,16 @@ Crane accepts rate coefficients in three formats: constant, function (denoted by
 
 An example of the usage of each is shown below. 
 
-``[ChemicalReactions]``
-  ``[./ScalarNetwork]``
-     ``species = 'e Ar* Ar+ Ar Ar2+'``
-     ``reaction_coefficient_format = 'rate'``
-     ``file_location = 'file_example'``
+     `species = 'e Ar* Ar+ Ar Ar2+'`
+     `reaction_coefficient_format = 'rate'`
+     `file_location = 'file_example'`
 
-     ``equation_variables = 'Te'``
-     ``sampling_variable = 'reduced_field'``
-     ``reactions = 'e + Ar -> e + e + Ar+          : EEDF (Ar_ionization.txt)``
-                  ``Ar2+ + e -> Ar* + Ar           : {8.5e-7*((Te/1.5)*11600/300.0)^(-0.67)}``
-                  ``Ar* + Ar* -> Ar2+ + e          : 6.0e-10'``
-  ``[../]``
-``[]``
-
+     `equation_variables = 'Te'`
+     `sampling_variable = 'reduced_field'`
+     `reactions = 'e + Ar -> e + e + Ar+          : EEDF (Ar_ionization.txt)`
+                  `Ar2+ + e -> Ar* + Ar           : {8.5e-7*((Te/1.5)*11600/300.0)^(-0.67)}`
+                  `Ar* + Ar* -> Ar2+ + e          : 6.0e-10'`
+  
 ## Tabulated Rate Coefficients
 In the tabulated case, all rate coefficients should be stored in individual files. Crane will search for the file named in parenthesis in a location designated by the file_location input parameter. In this case, Crane will search for the file 'Ar_ionization.txt' in the file_example/ directory. If no file_location is provided, Crane will search in the same directory as the input file. A subset of Ar_ionization.txt is shown below. The left column is the reduced electric field value (E/N, in units of V m^2), and the right is the rate coefficient value in units of m^3/s: 
 
